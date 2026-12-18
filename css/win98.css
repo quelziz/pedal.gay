@@ -421,3 +421,5 @@ a { color: var(--link); }
   .about { order: 6; flex: none; }
   .sidebar > .buttons-window { order: 7; margin-top: 0; }
 }
+
+.red-truth { color: #c80000; }
