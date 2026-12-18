@@ -57,7 +57,7 @@
       var name = msg.querySelector("b a") || msg.querySelector("b");
       var text = msg.querySelector("blockquote");
       if (name) name.textContent = clean(name.textContent);
-      if (text) text.textContent = clean(text.textContent);
+      if (text) text.replaceChildren(window.guestbookHtml(text.textContent, clean));
       var link = msg.querySelector("b a");
       if (link && clean(link.href) !== link.href) link.removeAttribute("href");
     });
