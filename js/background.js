@@ -3,7 +3,7 @@
   var TILE = 320;
 
   function fit() {
-    document.body.style.backgroundSize = TILE / window.devicePixelRatio + "px";
+    document.documentElement.style.setProperty("--bg-size", TILE / window.devicePixelRatio + "px");
   }
 
   fit();
